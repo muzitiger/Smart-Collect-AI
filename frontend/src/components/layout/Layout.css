@@ -1,0 +1,88 @@
+/* Layout component styles */
+
+.user-profile-trigger:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+
+/* Sidebar responsive behavior */
+@media (max-width: 992px) {
+  .ant-layout-sider {
+    position: fixed !important;
+    left: 0;
+    top: 64px;
+    height: calc(100vh - 64px) !important;
+    z-index: 999;
+  }
+  
+  .ant-layout-sider-collapsed {
+    left: -80px;
+  }
+}
+
+/* Smooth transitions */
+.ant-layout-sider {
+  transition: all 0.2s;
+}
+
+.ant-menu {
+  transition: all 0.2s;
+}
+
+/* Custom scrollbar for sidebar */
+.ant-layout-sider::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ant-layout-sider::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.ant-layout-sider::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.ant-layout-sider::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Breadcrumb styling */
+.ant-breadcrumb {
+  font-size: 14px;
+}
+
+.ant-breadcrumb-link {
+  color: rgba(0, 0, 0, 0.65);
+  transition: color 0.2s;
+}
+
+.ant-breadcrumb-link:hover {
+  color: #1890ff;
+}
+
+/* Content area styling */
+.layout-content {
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  min-height: calc(100vh - 140px);
+}
+
+/* Header styling */
+.layout-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Menu item active state */
+.ant-menu-item-selected {
+  background-color: #e6f7ff !important;
+  border-right: 3px solid #1890ff;
+}
+
+.ant-menu-submenu-selected > .ant-menu-submenu-title {
+  color: #1890ff !important;
+}

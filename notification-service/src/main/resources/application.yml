@@ -1,0 +1,24 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: notification-service
+  
+  profiles:
+    include: common
+
+# Eureka客户端配置
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_SERVER:http://localhost:8761/eureka/}
+  instance:
+    prefer-ip-address: true
+    metadata-map:
+      version: 1.0.0
+
+# 日志配置
+logging:
+  level:
+    com.ai.collection.notification: DEBUG

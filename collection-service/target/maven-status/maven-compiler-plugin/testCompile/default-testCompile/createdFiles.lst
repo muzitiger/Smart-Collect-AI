@@ -1,0 +1,15 @@
+com/ai/collection/collection/integration/CollectionTriggerConditionsTest.class
+com/ai/collection/collection/service/NotificationTemplateServiceTest.class
+com/ai/collection/collection/integration/AutomatedNotificationIntegrationTest.class
+com/ai/collection/collection/service/SMSNotificationServiceTest.class
+com/ai/collection/collection/integration/SalesCollaborationIntegrationTest.class
+com/ai/collection/collection/service/OverdueDetectionServiceTest.class
+com/ai/collection/collection/service/AutomatedNotificationServiceTest.class
+com/ai/collection/collection/CollectionTestConfiguration.class
+com/ai/collection/collection/service/AIVoiceCallServiceTest.class
+com/ai/collection/collection/service/EmailNotificationServiceTest.class
+com/ai/collection/collection/service/WeChatNotificationServiceTest.class
+com/ai/collection/collection/service/VoiceRecordingServiceTest.class
+com/ai/collection/collection/service/SpeechToTextServiceTest.class
+com/ai/collection/collection/service/SalesCollaborationServiceTest.class
+com/ai/collection/collection/service/CollectionTaskGenerationServiceTest.class

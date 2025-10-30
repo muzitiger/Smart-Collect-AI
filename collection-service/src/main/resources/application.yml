@@ -1,0 +1,92 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: collection-service
+  
+  profiles:
+    include: common
+
+# Eureka客户端配置
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_SERVER:http://localhost:8761/eureka/}
+  instance:
+    prefer-ip-address: true
+    metadata-map:
+      version: 1.0.0
+
+# 催收系统配置
+collection:
+  # 催收触发阈值配置
+  thresholds:
+    stage1: 1000    # 1-15天催收金额阈值
+    stage2: 5000    # 16-30天催收金额阈值
+    stage3: 10000   # 31-60天催收金额阈值
+    stage4: 50000   # >60天催收金额阈值
+  
+  # 定时任务配置
+  scheduler:
+    overdue-detection-cron: "0 0 2 * * ?"  # 每日凌晨2点执行逾期检测
+    task-processing-cron: "0 */30 * * * ?"  # 每30分钟处理催收任务
+  
+  # 催收人员配置
+  assignment:
+    sales-representatives:
+      - "张销售"
+      - "李销售"
+      - "王销售"
+      - "赵销售"
+      - "陈销售"
+    collection-specialists:
+      - "张催收"
+      - "李催收"
+      - "王催收"
+      - "赵催收"
+    senior-collection-specialists:
+      - "张高级催收"
+      - "李高级催收"
+    legal-staff:
+      - "张法务"
+      - "李法务"
+
+# 企业微信配置
+wechat:
+  corp:
+    id: ${WECHAT_CORP_ID:}
+    secret: ${WECHAT_CORP_SECRET:}
+  agent:
+    id: ${WECHAT_AGENT_ID:}
+  api:
+    base-url: ${WECHAT_API_BASE_URL:https://qyapi.weixin.qq.com}
+
+# 日志配置
+logging:
+  level:
+    com.ai.collection.collection: DEBUG
+    org.springframework.scheduling: DEBUG
+# AI语音外呼配置
+
+app:
+  voice:
+    # 录音存储配置
+    recording:
+      storage:
+        path: ${VOICE_RECORDING_PATH:/var/recordings}
+      retention:
+        days: ${VOICE_RECORDING_RETENTION_DAYS:90}
+    # 通话时间限制
+    call:
+      allowed-hours:
+        start: 8
+        end: 22
+    # 语音转文字配置
+    speech-to-text:
+      confidence-threshold: 0.8
+      batch-size: 10
+    # AI服务配置
+    ai:
+      max-retries: 3
+      timeout-seconds: 30

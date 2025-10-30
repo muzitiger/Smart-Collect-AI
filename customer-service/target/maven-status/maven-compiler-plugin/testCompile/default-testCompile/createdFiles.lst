@@ -1,0 +1,12 @@
+com/ai/collection/customer/CustomerTestConfiguration.class
+com/ai/collection/customer/integration/QualityDepositManagementIntegrationTest.class
+com/ai/collection/customer/entity/CreditScoreCalculationTest.class
+com/ai/collection/customer/entity/CreditHistoryTest.class
+com/ai/collection/customer/entity/CreditScoreTest.class
+com/ai/collection/customer/service/QualityDepositManagementServiceTest.class
+com/ai/collection/customer/repository/CreditHistoryRepositoryTest.class
+com/ai/collection/customer/repository/CustomerRepositoryTest.class
+com/ai/collection/customer/integration/WhitelistManagementIntegrationTest.class
+com/ai/collection/customer/entity/CustomerEntityTest.class
+com/ai/collection/customer/service/WhitelistManagementServiceTest.class
+com/ai/collection/customer/repository/CreditScoreRepositoryTest.class
